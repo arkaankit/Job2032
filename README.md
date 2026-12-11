@@ -2,7 +2,7 @@
 
 **Which jobs grow and shrink by 2032? An interactive explainer of the World Economic Forum's *Future of Jobs Report 2027*.**
 
-🔗 **Live site:** add your link here (e.g. https://jobs2032.vercel.app)
+🔗 **Live site:** add your link here - https://job2032.vercel.app/ 
 
 ![Jobs 2032 preview](og-image.png)
 
